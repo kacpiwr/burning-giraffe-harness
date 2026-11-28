@@ -1,0 +1,11 @@
+{
+  "name": "burning-giraffe-harness",
+  "owner": { "name": "Kacper Wróbel" },
+  "plugins": [
+    {
+      "name": "burning-giraffe-harness",
+      "source": "./",
+      "description": "Personal Claude Code harness: skills, subagents and hooks."
+    }
+  ]
+}

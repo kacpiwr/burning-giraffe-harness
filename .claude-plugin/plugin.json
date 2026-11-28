@@ -1,0 +1,8 @@
+{
+  "name": "burning-giraffe-harness",
+  "version": "0.1.0",
+  "description": "Personal Claude Code harness: skills, subagents and hooks for spec -> plan -> implement -> verify -> retro work.",
+  "author": { "name": "Kacper Wróbel" },
+  "license": "MIT",
+  "keywords": ["claude-code", "skills", "hooks", "agents", "workflow"]
+}
